@@ -19,5 +19,7 @@ In `_polymod_meta.json`, you can define the mod name, the name of the author, et
 
 Now, about `_polymod_icon.png`, it's just a simple .png icon for the mod. Just keep in mind that whatever image it is, it will always be squished into a 150 by 150 resolution. So a 1:1 aspect ratio is recommended for your image.
 
+When you're done with that, you're basically good to go!
+
 ## Quick Example
 Here's an example mod by [Master Eric](https://twitter.com/EliteMasterEric) > [here](https://github.com/EnigmaEngine/ModCore-Tricky-Mod) <

@@ -13,13 +13,16 @@ Doing this manually is not a problem, but it would be faster if you copy-and-pas
 
 The information for the mod is stored in two files. Those two files are `_polymod_icon.png` and `_polymod_meta.json`.
 
-In `_polymod_meta.json`, you can define the mod name, the name of the author, etc.
+### `_polymod_meta.json`
 
-![](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/art/polymodtutorial/polymods3.png?raw=true)
+In [`_polymod_meta.json`](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/example_mods/Template/_polymod_meta.json), you can define the mod name, the name of the author, etc.:
 
-Now, about `_polymod_icon.png`, it's just a simple .png icon for the mod. Just keep in mind that whatever image it is, it will always be squished into a 150 by 150 resolution. So a 1:1 aspect ratio is recommended for your image.
+Example:<br>![example](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/art/polymodtutorial/polymods3.png?raw=true)
+
+### `_polymod_icon.png`
+Now, about [`_polymod_icon.png`](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/example_mods/Template/_polymod_icon.png), it's just a simple `.png` icon for the mod. Just keep in mind that **whatever image it is, it will always be squished into a** `150 by 150` **resolution**. So a `1:1` aspect ratio is recommended for your image.
 
 When you're done with that, you're basically good to go!
 
 ## Quick Example
-Here's an example mod by [Master Eric](https://twitter.com/EliteMasterEric) > [here](https://github.com/EnigmaEngine/ModCore-Tricky-Mod) <
+Here's an example mod by [Master Eric](https://twitter.com/EliteMasterEric) » [here](https://github.com/EnigmaEngine/ModCore-Tricky-Mod) «

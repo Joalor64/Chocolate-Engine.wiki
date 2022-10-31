@@ -15,7 +15,7 @@ The information for the mod is stored in two files. Those two files are `_polymo
 
 ### `_polymod_meta.json`
 
-In [`_polymod_meta.json`](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/example_mods/Template/_polymod_meta.json), you can define the mod name, the name of the author, etc.:
+In [`_polymod_meta.json`](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/example_mods/Template/_polymod_meta.json), you can define the mod name, the name of the author, etc.
 
 Example:<br>![example](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/art/polymodtutorial/polymods3.png?raw=true)
 

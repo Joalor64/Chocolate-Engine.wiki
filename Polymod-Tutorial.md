@@ -13,19 +13,19 @@ Doing this manually is not a problem, but it would be faster if you copy-and-pas
 
 The information for a mod is stored in six files. Only one of those files is mandatory.
 
-* _polymod_meta.json
+* `_polymod_meta.json`
   * This file tells Polymod all about your mod, such as name and description. This file is **MANDATORY**.
   * Learn about how to write this file below.
-* _polymod_icon.png
+* `_polymod_icon.png`
   * The icon for your mod. Be sure to provide one.
-* _polymod_pack.txt
+* `_polymod_pack.txt`
   * Used for making modpacks of any kind.
-* LICENSE.txt
+* `LICENSE.txt`
   * This is just the general software license used by the mod. Without it, your mod is under All Rights Reserved.
-* ASSET_LICENSE.txt
+* `ASSET_LICENSE.txt`
   * This license is specifically for the mod's assets.
   * Creative Commons is recommended.
-* CODE_LICENSE.txt
+* `CODE_LICENSE.txt`
   * This license is for code/script-specific licensing items.
   * General Public License v3.0, Apache License 2.0, and MIT are all recommended.
 

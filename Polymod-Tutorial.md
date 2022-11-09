@@ -11,7 +11,7 @@ Doing this manually is not a problem, but it would be faster if you copy-and-pas
 
 ## In-Game Mod Info
 
-The information for a mod is stored in six files. Only one of those files is mandatory.
+The information for a mod is stored in six files. Only one of those files are mandatory.
 
 * `_polymod_meta.json`
   * This file tells Polymod all about your mod, such as name and description. This file is **MANDATORY**.

@@ -25,7 +25,7 @@ Example:<br>![example](https://github.com/Joalor64GH/Chocolate-Engine/blob/maste
 Now, about [`_polymod_icon.png`](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/example_mods/Template/_polymod_icon.png), it's just a simple `.png` icon for the mod. Just keep in mind that **whatever image it is, it will always be squished into a** `150 by 150` **resolution**. So a `1:1` aspect ratio is recommended for your image.
 
 ### `_polymod_pack.txt`
-As for [`_polymod_pack.txt`](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/example_mods/Template/_polymod_pack.txt), This is what the new `ModCore.hx` takes care of. 
+As for [`_polymod_pack.txt`](https://github.com/Joalor64GH/Chocolate-Engine/blob/master/example_mods/Template/_polymod_pack.txt), this is what the new `ModCore.hx` takes care of. 
 
 To create a modpack, add the following text to a `.txt` file:
 
